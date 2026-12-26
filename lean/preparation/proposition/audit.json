@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The lower bound excludes zero, and both programs contain the first input exactly once.",
+      "clause": "index",
+      "conclusion": "The target counts distinct positive inputs meeting both prime tests.",
+      "definitions": "The element is a multiplier m, while the center is a separate computed integer.",
+      "dependencies": "Lean uses natural numbers, a set comprehension, and the ordinary order predicate.",
+      "hypotheses": "Both programs start at one, and the infinite target explicitly excludes the zeroth index.",
+      "nonvacuity": "The first input gives center thirty and two valid prime neighbors.",
+      "quantifiers": "The set ranges over natural multipliers and requires a positive multiplier for every counted element.",
+      "scope_and_credit": "Gerasimov’s revision twelve clarifies that the entries are the multipliers, and revision twenty-three fixes the exact wording.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For the first positive input the center is thirty, so subtracting one does not truncate.",
+      "clause": "center",
+      "conclusion": "The central value equals the cube of three times the multiplier plus that same multiple, as Lean checks.",
+      "definitions": "The cubic term has coefficient twenty-seven, with three times the multiplier added.",
+      "dependencies": "Only natural multiplication, the third power, and addition enter the formula.",
+      "hypotheses": "The fixed cubic is applied once to each positive input without another free parameter.",
+      "nonvacuity": "Centers at inputs one and two are thirty and two hundred twenty-two respectively.",
+      "quantifiers": "The center is uniquely determined by the same multiplier used in both prime predicates.",
+      "scope_and_credit": "This matches the cubic introduced by Gerasimov and is distinct from the linear family case.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Input two gives a lower endpoint equal to thirteen times seventeen and fails.",
+      "clause": "left",
+      "conclusion": "Each accepted multiplier contributes only if its predecessor endpoint is prime.",
+      "definitions": "The lower endpoint is the center decreased by one, using natural subtraction.",
+      "dependencies": "This clause uses the natural prime predicate with the frozen cubic and positive input condition.",
+      "hypotheses": "A positive input has center at least thirty, so the intended integer predecessor is the same natural number.",
+      "nonvacuity": "At input one the lower endpoint twenty-nine is prime.",
+      "quantifiers": "For every counted input the primality predicate holds at its lower endpoint.",
+      "scope_and_credit": "The lower endpoint appears explicitly in the fixed source definition and in both programs.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Input one gives thirty-one on the upper side, and there is no subtraction or sign ambiguity.",
+      "clause": "right",
+      "conclusion": "Each accepted multiplier has a prime successor endpoint.",
+      "definitions": "The upper endpoint is the same center increased by one.",
+      "dependencies": "Mathlib primality and the arithmetic definition of the center suffice.",
+      "hypotheses": "The center and positive multiplier are those already used for the lower endpoint.",
+      "nonvacuity": "The first successful center gives prime thirty-one together with prime twenty-nine.",
+      "quantifiers": "For every counted input the primality predicate also holds at its upper endpoint.",
+      "scope_and_credit": "The upper endpoint uses the explicit positive shift prescribed by Gerasimov.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Individual success on one endpoint cannot admit a multiplier when the other endpoint is composite.",
+      "clause": "both",
+      "conclusion": "Every successful multiplier gives a twin pair whose center is its prescribed cubic value.",
+      "definitions": "The set comprehension uses conjunction, with both predicates evaluated at the same multiplier.",
+      "dependencies": "The two arithmetic predicates are checked with exact trial division in the finite comparison.",
+      "hypotheses": "Neither primality test is optional and neither can use a different input.",
+      "nonvacuity": "The Rust replay found sixty successful inputs in the finite interval and exact agreement of both expanded forms.",
+      "quantifiers": "Both prime conditions hold for each single membership witness.",
+      "scope_and_credit": "The source uses the word and for the endpoints, and both source programs implement this conjunction.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Earlier proofs cover only bounded thresholds. Their witnesses do not give an unbounded supply of indices.",
+      "clause": "infinite",
+      "conclusion": "Infinitude is equivalent to a witness above every threshold. The pinned reduction leaves the arbitrary thresholds at least five hundred.",
+      "definitions": "The set is specifically the positive indices satisfying the two prime tests.",
+      "dependencies": "Lean checked the infinitude equivalence and both bounded proofs after substituting the proposition for the unfinished declaration.",
+      "hypotheses": "The original conjecture imposes no finite search bound, no additional hypothesis and no restrictions on consecutive successes.",
+      "nonvacuity": "There are sixty verified successes through one thousand five hundred, including the two bounded witnesses cited by prior work.",
+      "quantifiers": "The target is infinitude of the set of qualifying multipliers.",
+      "scope_and_credit": "Gerasimov introduces the conjecture in revision fifteen. The later work is credited to sturdy4days, derek1403 and qwe75983.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "376abdf98ff901d5a86ee34331a3d3d96fc89fc2e6a01cd3afbd291a9356dd5a",
+  "repository": "lean4human/L4H-20261226-153040-A7FD-GerasimovCubicTwinPrimeCenters",
+  "reviewer_operation": "site-review-CSwiRUAva5Dyj1xWuNNSLVuG8xEtVSLx9zPb_5mjJEg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The six selected clauses account for every feature of the fixed statement: the positive multiplier, the cubic center, the lower and upper endpoints, the requirement that both endpoints be prime at the same multiplier, and infinitude of those multipliers. The frozen Lean proposition agrees exactly with the earlier stated conjecture. The independently replayed reduction and both bounded subproofs leave the unbounded third case equivalent to the original target.",
+  "source_digest": "672f008b880afecfddb4e369454b80315d3db99021d8ee72d41679e972eb7afc",
+  "target_id": "proposition"
+}

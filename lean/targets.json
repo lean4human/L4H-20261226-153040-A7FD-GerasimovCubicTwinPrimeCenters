@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "4c1cb77b0dfe31ac7eda930f9295dfc1b6d00caa4d2747bb1df7cb957b152e50",
-      "source": {
-        "revision": "a31d9bc175c2db46dc7d656ac8a6d58ce08465b2",
-        "path": "README.md",
-        "sha256": "672f008b880afecfddb4e369454b80315d3db99021d8ee72d41679e972eb7afc",
-        "authors": [
-          "Juri-Stepan Gerasimov"
-        ],
-        "locator": "Juri-Stepan Gerasimov, OEIS A371029, revision twenty-three, lines five and six, conjecture that the set of successful positive integers is infinite.",
-        "prior_credit": "Juri-Stepan Gerasimov proposed this conjecture in March 2024. His entry lists the multipliers that produce a pair of primes. Amiram Eldar supplied the Mathematica program."
-      },
       "reading": {
         "en": {
           "statement": "Are there infinitely many positive integers $m$ for which the two numbers\n\n$$27m^3+3m-1\\quad\\text{and}\\quad 27m^3+3m+1$$\n\nare both prime?",
@@ -35,7 +23,43 @@
           "title": "以三次多项式的值为中点的孪生素数有无穷多对吗",
           "value": "中点必须等于三的某个正倍数与它的立方之和。即使在其他中点能找到无穷多对孪生素数，这个问题依然有待回答。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The center is at least thirty for positive m. Natural subtraction therefore agrees with subtraction in the integers. The source programs start at one. Their finite cutoff is absent from the conjecture.",
+        "correspondence": {
+          "conclusion": "The set of successful multipliers is infinite.",
+          "correspondence": "The set contains the source indices m. Its predicate evaluates the cubic at that same index for each primality test and joins the tests by conjunction. Set infinitude is exactly the assertion about the sequence of successful indices.",
+          "definitions": "A positive integer m determines a natural number center. Its immediate predecessor and successor must both be prime.",
+          "hypotheses": "Let $m$ range over the positive integers. Set $K(m)=27m^3+3m$. The tests on the two neighbors use the same $m$.",
+          "reviewer": "site-review-CSwiRUAva5Dyj1xWuNNSLVuG8xEtVSLx9zPb_5mjJEg",
+          "scope": "The center is at least thirty for positive m. Natural subtraction therefore agrees with subtraction in the integers. The source programs start at one. Their finite cutoff is absent from the conjecture.",
+          "source_statement": "Are there infinitely many positive integers $m$ for which the two numbers\n\n$$27m^3+3m-1\\quad\\text{and}\\quad 27m^3+3m+1$$\n\nare both prime?"
+        },
+        "dependencies": "Natural number arithmetic, primality, sets and infinitude.",
+        "domains": "A positive integer m determines a natural number center. Its immediate predecessor and successor must both be prime.",
+        "evidence": {
+          "audit_sha256": "495ee1145611289f66da384e07a1a7f62d29702df3ba6e614cd4f234a2ea9ad5",
+          "owner_pull_request": 1,
+          "proposal_sha256": "376abdf98ff901d5a86ee34331a3d3d96fc89fc2e6a01cd3afbd291a9356dd5a"
+        },
+        "nonvacuity": "One gives the primes twenty-nine and thirty-one. Two gives a center of 222 whose predecessor is thirteen times seventeen.",
+        "preparer": "site-publication-a31d9bc175c2db46dc7d656ac8a6d58ce08465b2",
+        "reviewer": "site-review-CSwiRUAva5Dyj1xWuNNSLVuG8xEtVSLx9zPb_5mjJEg",
+        "source_sha256": "672f008b880afecfddb4e369454b80315d3db99021d8ee72d41679e972eb7afc",
+        "target_digest": "4c1cb77b0dfe31ac7eda930f9295dfc1b6d00caa4d2747bb1df7cb957b152e50"
+      },
+      "source": {
+        "authors": [
+          "Juri-Stepan Gerasimov"
+        ],
+        "locator": "Juri-Stepan Gerasimov, OEIS A371029, revision twenty-three, lines five and six, conjecture that the set of successful positive integers is infinite.",
+        "path": "README.md",
+        "prior_credit": "Juri-Stepan Gerasimov proposed this conjecture in March 2024. His entry lists the multipliers that produce a pair of primes. Amiram Eldar supplied the Mathematica program.",
+        "revision": "a31d9bc175c2db46dc7d656ac8a6d58ce08465b2",
+        "sha256": "672f008b880afecfddb4e369454b80315d3db99021d8ee72d41679e972eb7afc"
+      },
+      "state": "ready",
+      "target_digest": "4c1cb77b0dfe31ac7eda930f9295dfc1b6d00caa4d2747bb1df7cb957b152e50"
     }
   }
 }
