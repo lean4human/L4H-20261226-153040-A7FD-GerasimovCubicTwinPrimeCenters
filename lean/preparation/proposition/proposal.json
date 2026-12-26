@@ -1,0 +1,105 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Numbers m",
+      "id": "index",
+      "lean_fragment": "1 ≤ m",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "k = 27*m^3 + 3*m",
+      "id": "center",
+      "lean_fragment": "27 * m ^ 3 + 3 * m",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "k-1",
+      "id": "left",
+      "lean_fragment": "Nat.Prime (gerasimovCenter m - 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "k+1 are primes",
+      "id": "right",
+      "lean_fragment": "Nat.Prime (gerasimovCenter m + 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "k-1 and k+1 are primes",
+      "id": "both",
+      "lean_fragment": "Nat.Prime (gerasimovCenter m - 1) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "this sequence is infinite",
+      "id": "infinite",
+      "lean_fragment": "Set.Infinite gerasimovIndices",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-a31d9bc175c2db46dc7d656ac8a6d58ce08465b2",
+  "reading": {
+    "en": {
+      "contribution": "The midpoint has to be the sum of a positive multiple of three and its cube. A supply of twin primes at other midpoints would leave this question open.",
+      "credit": "Juri-Stepan Gerasimov proposed this conjecture in March 2024. His entry lists the multipliers that produce a pair of primes. Amiram Eldar supplied the Mathematica program.",
+      "motivation": "The first successful multiplier gives the pair twenty-nine and thirty-one. The next three multipliers fail. The fifth, sixth and seventh all work. Can one find successful multipliers arbitrarily far out?",
+      "statement": "Are there infinitely many positive integers $m$ for which the two numbers\n\n$$27m^3+3m-1\\quad\\text{and}\\quad 27m^3+3m+1$$\n\nare both prime?",
+      "title": "Twin primes centered at a cubic polynomial"
+    },
+    "zh": {
+      "contribution": "中点必须等于三的某个正倍数与它的立方之和。即使在其他中点能找到无穷多对孪生素数，这个问题依然有待回答。",
+      "credit": "Juri-Stepan Gerasimov 于 2024 年 3 月提出此猜想。他在条目中列出能产生孪生素数对的乘数。Amiram Eldar 提供了 Mathematica 程序。",
+      "motivation": "第一个乘数给出二十九和三十一。接下来三个乘数都不符合条件，第五、第六和第七个却都符合。能否找到任意大的合格乘数？",
+      "statement": "是否有无穷多个正整数 $m$，使得\n\n$$27m^3+3m-1\\quad\\text{和}\\quad 27m^3+3m+1$$\n\n同时为素数？",
+      "title": "以三次多项式的值为中点的孪生素数有无穷多对吗"
+    }
+  },
+  "repository": "lean4human/L4H-20261226-153040-A7FD-GerasimovCubicTwinPrimeCenters",
+  "review_scope": {
+    "boundary_cases": "The center is at least thirty for positive m. Natural subtraction therefore agrees with subtraction in the integers. The source programs start at one. Their finite cutoff is absent from the conjecture.",
+    "correspondence": {
+      "conclusion": "The set of successful multipliers is infinite.",
+      "correspondence": "The set contains the source indices m. Its predicate evaluates the cubic at that same index for each primality test and joins the tests by conjunction. Set infinitude is exactly the assertion about the sequence of successful indices.",
+      "definitions": "A positive integer m determines a natural number center. Its immediate predecessor and successor must both be prime.",
+      "hypotheses": "Let $m$ range over the positive integers. Set $K(m)=27m^3+3m$. The tests on the two neighbors use the same $m$.",
+      "reviewer": "site-review-CSwiRUAva5Dyj1xWuNNSLVuG8xEtVSLx9zPb_5mjJEg",
+      "scope": "The center is at least thirty for positive m. Natural subtraction therefore agrees with subtraction in the integers. The source programs start at one. Their finite cutoff is absent from the conjecture.",
+      "source_statement": "Are there infinitely many positive integers $m$ for which the two numbers\n\n$$27m^3+3m-1\\quad\\text{and}\\quad 27m^3+3m+1$$\n\nare both prime?"
+    },
+    "dependencies": "Natural number arithmetic, primality, sets and infinitude.",
+    "domains": "A positive integer m determines a natural number center. Its immediate predecessor and successor must both be prime.",
+    "nonvacuity": "One gives the primes twenty-nine and thirty-one. Two gives a center of 222 whose predecessor is thirteen times seventeen.",
+    "preparer": "site-publication-a31d9bc175c2db46dc7d656ac8a6d58ce08465b2",
+    "reviewer": "site-review-CSwiRUAva5Dyj1xWuNNSLVuG8xEtVSLx9zPb_5mjJEg",
+    "source_sha256": "672f008b880afecfddb4e369454b80315d3db99021d8ee72d41679e972eb7afc",
+    "target_digest": "4c1cb77b0dfe31ac7eda930f9295dfc1b6d00caa4d2747bb1df7cb957b152e50"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Juri-Stepan Gerasimov"
+    ],
+    "locator": "Juri-Stepan Gerasimov, OEIS A371029, revision twenty-three, lines five and six, conjecture that the set of successful positive integers is infinite.",
+    "path": "README.md",
+    "prior_credit": "Juri-Stepan Gerasimov proposed this conjecture in March 2024. His entry lists the multipliers that produce a pair of primes. Amiram Eldar supplied the Mathematica program.",
+    "revision": "a31d9bc175c2db46dc7d656ac8a6d58ce08465b2",
+    "sha256": "672f008b880afecfddb4e369454b80315d3db99021d8ee72d41679e972eb7afc"
+  },
+  "source_digest": "672f008b880afecfddb4e369454b80315d3db99021d8ee72d41679e972eb7afc",
+  "sources": {
+    "README.md": {
+      "sha256": "672f008b880afecfddb4e369454b80315d3db99021d8ee72d41679e972eb7afc"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Defs\nimport Mathlib.Data.Set.Finite.Basic\n\ndef gerasimovCenter (m : ℕ) : ℕ := 27 * m ^ 3 + 3 * m\n\ndef gerasimovIndices : Set ℕ :=\n  {m : ℕ | 1 ≤ m ∧ Nat.Prime (gerasimovCenter m - 1) ∧\n    Nat.Prime (gerasimovCenter m + 1)}\n\ndef wishpool_target_prop : Prop :=\n  Set.Infinite gerasimovIndices\n",
+    "state": "preparing",
+    "target_digest": "4c1cb77b0dfe31ac7eda930f9295dfc1b6d00caa4d2747bb1df7cb957b152e50"
+  },
+  "target_id": "proposition"
+}
