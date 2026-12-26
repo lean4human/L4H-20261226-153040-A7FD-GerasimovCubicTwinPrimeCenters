@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261226-153040-A7FD-GerasimovCubicTwinPrimeCenters",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "4c1cb77b0dfe31ac7eda930f9295dfc1b6d00caa4d2747bb1df7cb957b152e50",
+      "source": {
+        "revision": "a31d9bc175c2db46dc7d656ac8a6d58ce08465b2",
+        "path": "README.md",
+        "sha256": "672f008b880afecfddb4e369454b80315d3db99021d8ee72d41679e972eb7afc",
+        "authors": [
+          "Juri-Stepan Gerasimov"
+        ],
+        "locator": "Juri-Stepan Gerasimov, OEIS A371029, revision twenty-three, lines five and six, conjecture that the set of successful positive integers is infinite.",
+        "prior_credit": "Juri-Stepan Gerasimov proposed this conjecture in March 2024. His entry lists the multipliers that produce a pair of primes. Amiram Eldar supplied the Mathematica program."
+      },
+      "reading": {
+        "en": {
+          "statement": "Are there infinitely many positive integers $m$ for which the two numbers\n\n$$27m^3+3m-1\\quad\\text{and}\\quad 27m^3+3m+1$$\n\nare both prime?",
+          "title": "Twin primes centered at a cubic polynomial",
+          "value": "The midpoint has to be the sum of a positive multiple of three and its cube. A supply of twin primes at other midpoints would leave this question open."
+        },
+        "zh": {
+          "statement": "是否有无穷多个正整数 $m$，使得\n\n$$27m^3+3m-1\\quad\\text{和}\\quad 27m^3+3m+1$$\n\n同时为素数？",
+          "title": "以三次多项式的值为中点的孪生素数有无穷多对吗",
+          "value": "中点必须等于三的某个正倍数与它的立方之和。即使在其他中点能找到无穷多对孪生素数，这个问题依然有待回答。"
+        }
+      }
+    }
+  }
 }
